@@ -1,4 +1,4 @@
-FROM	ubuntu:questing
+FROM	ubuntu:stonking
 
 LABEL	name=resonite-headless org.opencontainers.image.authors="panther.ru@gmail.com"
 
